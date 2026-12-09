@@ -1,3 +1,12 @@
+const siteHeader = document.querySelector("header");
+
+function updateHeaderHeight() {
+    document.documentElement.style.setProperty("--header-height", `${siteHeader.offsetHeight}px`);
+}
+
+updateHeaderHeight();
+new ResizeObserver(updateHeaderHeight).observe(siteHeader);
+
 /* Dark Mode and Light Mode */
 
 const themeToggle = document.getElementById("themeToggle");

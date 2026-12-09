@@ -101,6 +101,7 @@ header {
     max-width: 1200px;
     margin: auto;
     padding: 75px 30px;
+    scroll-margin-top: var(--header-height, 0px);
 }
 
 .section-title {
